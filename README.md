@@ -1,1 +1,1 @@
-# lynkit_ui
+# Lynkit
